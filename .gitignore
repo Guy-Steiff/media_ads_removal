@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+*.m4a
+*.mp3
+*.mp4
+*.wav
+*.flac
+seg*.m4a
+seg*.mp3
+seg*.mp4
+seg*.wav
+segments.txt
+commands.txt
+
+# Keep example CSV
+!example.csv
+
